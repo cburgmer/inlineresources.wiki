@@ -53,7 +53,7 @@ The callback is called with a list of resources that failed to load in the form
     ```{ resourceType: "TYPE_OF_RESOURCE", url: "THE_FAILED_URL", msg: "A_HUMAN_READABLE_MSG" }```
 
 Resource types:
-  * _image_ an ```<img href="">```
+  * _image_ an ```<img href="">``` or ```<input type="image" src="">```
   * _stylesheet_ a ```<link rel="stylesheet" href="">``` or ```@import url("");```
   * _backgroundImage_ a ```background-image: url("");```
   * _fontFace_ a ```@font-face { src: url("") }```
