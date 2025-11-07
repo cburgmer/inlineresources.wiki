@@ -38,8 +38,9 @@ Inline all references (convenience method):
       * `'repeated'` forces a non-cached load for initial calls, while allowing the browser to cache repeated calls to the same URL,
       *  `'all'` will not employ any cache busting (default).
   * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API and `cache` set to some value other than `none`. Should be initialized with `{}`.
+  * **nonce** a value to be set on created script and style elements. Useful when a Content Security Policy is in place that requires it.
 
-###Return value:
+### Return value:
 
 All methods return [a promise](http://promises-aplus.github.io/promises-spec/) that is fulfilled once the content is rendered. The general call pattern for any of the methods is
 
